@@ -1,50 +1,33 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Para mi Muñequita</title>
-<meta name="claude:search" content="Una tarjeta navideña animada: al tocar, florece una flor rosa y aparece una dedicatoria. Fondo de noche con nieve.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para alguien que me importa</title>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--noche:#1b1740;--texto:#fff4f8;--rosa:#ff8fb8;--oro:#ffd479;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-body{margin:0;min-height:100vh;background:var(--noche);color:var(--texto);font:500 1.05rem/1.7 Quicksand,sans-serif;text-align:center;overflow-x:hidden}
-main{max-width:26rem;margin:auto;padding:1.5rem 1.25rem 3rem;position:relative}
-h1{font:700 2.8rem/1.2 'Dancing Script',cursive;color:var(--rosa);margin:.5rem 0}
-svg{width:100%;max-height:50vh}
-.p{transform:rotate(var(--a)) scale(.25);transition:transform 1.8s cubic-bezier(.3,1.4,.5,1) var(--d)}
-.abierta .p{transform:rotate(var(--a)) scale(1)}
-.msg{opacity:0;transition:opacity 1.5s 1.8s}
-.abierta .msg{opacity:1}
-.frase{font:700 1.7rem/1.4 'Dancing Script',cursive;color:var(--oro)}
-button{font:inherit;background:var(--rosa);color:var(--noche);border:0;border-radius:2rem;padding:.8rem 1.6rem;cursor:pointer}
-.abierta button{display:none}
-.nieve{position:fixed;top:-10px;width:5px;height:5px;border-radius:50%;background:var(--texto);opacity:.6;animation:caer linear infinite;pointer-events:none}
-@keyframes caer{to{transform:translateY(110vh)}}
-@media (prefers-reduced-motion:reduce){.nieve{display:none}.p,.msg{transition:none}}
+body{margin:0;min-height:100vh;background:linear-gradient(#221d4a,#6b3f6e 60%,#f29a6b);color:#fff6ec;font:500 1.05rem/1.7 Quicksand,sans-serif;text-align:center}
+main{max-width:26rem;margin:auto;padding:1.5rem 1.25rem 3rem}
+h1{font:700 2.5rem/1.2 'Dancing Script',cursive;color:#ffd99a}
+svg{width:12rem}
+.flor{transform:scale(.3);transition:transform 1.6s cubic-bezier(.3,1.5,.5,1)}
+.on .flor{transform:scale(1)}
+.msg p{opacity:0;transform:translateY(12px);transition:1.2s}
+.on .msg p{opacity:1;transform:none}
+.on p:nth-child(1){transition-delay:1s}.on p:nth-child(2){transition-delay:2s}.on p:nth-child(3){transition-delay:3s}.on p:nth-child(4){transition-delay:4s}.on p:nth-child(5){transition-delay:5s}
+button{font:inherit;background:#ffd99a;color:#221d4a;border:0;border-radius:2rem;padding:.8rem 2rem;cursor:pointer}
+.on button{display:none}
+.firma{font:700 1.7rem 'Dancing Script',cursive;color:#ffd99a}
 </style></head><body>
 <main id="m">
-<h1>Para mi Muñequita</h1>
-<svg viewBox="-110 -110 220 280" role="img" aria-label="Flor rosa">
-<path d="M0 0Q12 90 0 165" stroke="#5cbf8a" stroke-width="7" fill="none" stroke-linecap="round"/>
-<path d="M5 100Q50 60 75 80Q45 120 5 100M5 130Q-40 90 -70 112Q-40 148 5 130" fill="#5cbf8a"/>
-<g id="f"></g>
-<circle r="20" fill="#ffd479"/>
-</svg>
-<button id="b">Toca para abrir tu regalo</button>
+<h1>Para alguien que me importa</h1>
+<svg viewBox="0 0 200 250" role="img" aria-label="Ramo de flores"><path d="M100 225Q60 160 50 90M100 225V60M100 225Q140 160 150 90M100 225Q75 170 70 140M100 225Q125 170 132 142" stroke="#6fbf8b" stroke-width="5" fill="none"/><g transform="translate(50 90)"><g class="flor" style="transition-delay:0.2s"><ellipse cy="-17" rx="11" ry="18" fill="#ff8fb8" transform="rotate(0)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff8fb8" transform="rotate(60)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff8fb8" transform="rotate(120)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff8fb8" transform="rotate(180)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff8fb8" transform="rotate(240)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff8fb8" transform="rotate(300)"/><circle r="10" fill="#ffd45c"/></g></g><g transform="translate(150 90)"><g class="flor" style="transition-delay:0.4s"><ellipse cy="-17" rx="11" ry="18" fill="#c9a0ff" transform="rotate(0)"/><ellipse cy="-17" rx="11" ry="18" fill="#c9a0ff" transform="rotate(60)"/><ellipse cy="-17" rx="11" ry="18" fill="#c9a0ff" transform="rotate(120)"/><ellipse cy="-17" rx="11" ry="18" fill="#c9a0ff" transform="rotate(180)"/><ellipse cy="-17" rx="11" ry="18" fill="#c9a0ff" transform="rotate(240)"/><ellipse cy="-17" rx="11" ry="18" fill="#c9a0ff" transform="rotate(300)"/><circle r="10" fill="#ffd45c"/></g></g><g transform="translate(100 60)"><g class="flor" style="transition-delay:0s"><ellipse cy="-17" rx="11" ry="18" fill="#ff6f91" transform="rotate(0)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff6f91" transform="rotate(60)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff6f91" transform="rotate(120)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff6f91" transform="rotate(180)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff6f91" transform="rotate(240)"/><ellipse cy="-17" rx="11" ry="18" fill="#ff6f91" transform="rotate(300)"/><circle r="10" fill="#ffd45c"/></g></g><g transform="translate(70 140)"><g class="flor" style="transition-delay:0.6s"><ellipse cy="-17" rx="11" ry="18" fill="#fff1f6" transform="rotate(0)"/><ellipse cy="-17" rx="11" ry="18" fill="#fff1f6" transform="rotate(60)"/><ellipse cy="-17" rx="11" ry="18" fill="#fff1f6" transform="rotate(120)"/><ellipse cy="-17" rx="11" ry="18" fill="#fff1f6" transform="rotate(180)"/><ellipse cy="-17" rx="11" ry="18" fill="#fff1f6" transform="rotate(240)"/><ellipse cy="-17" rx="11" ry="18" fill="#fff1f6" transform="rotate(300)"/><circle r="10" fill="#ffd45c"/></g></g><g transform="translate(132 142)"><g class="flor" style="transition-delay:0.8s"><ellipse cy="-17" rx="11" ry="18" fill="#ffab7a" transform="rotate(0)"/><ellipse cy="-17" rx="11" ry="18" fill="#ffab7a" transform="rotate(60)"/><ellipse cy="-17" rx="11" ry="18" fill="#ffab7a" transform="rotate(120)"/><ellipse cy="-17" rx="11" ry="18" fill="#ffab7a" transform="rotate(180)"/><ellipse cy="-17" rx="11" ry="18" fill="#ffab7a" transform="rotate(240)"/><ellipse cy="-17" rx="11" ry="18" fill="#ffab7a" transform="rotate(300)"/><circle r="10" fill="#ffd45c"/></g></g><path d="M62 175L100 240L138 175Q100 200 62 175Z" fill="#fff6ec"/><path d="M82 212Q100 222 118 212L115 222Q100 230 85 222Z" fill="#e8657a"/></svg><br>
+<button id="b">Ábrelo</button>
 <div class="msg" aria-live="polite">
-<p class="frase">“A las niñas buenas también les dan regalo”</p>
-<p>Sé que esta Navidad no te llegó ningún regalo, y no quería que se quedara así. Esta flor la hice para ti: no se marchita y es solo tuya.</p>
-<p>Eres muy especial para mí. Te tengo mucho cariño y aprecio.</p>
-<p class="frase">¡Feliz Navidad, Muñequita!</p>
-<p>Con cariño, Hector</p>
+<p>Quería que supieras algo: me importas, y mucho.</p>
+<p>También he aprendido que mi camino me toca elegirlo a mí. A partir de ahora, solo yo voy a decidir por mí mismo.</p>
+<p>Y hoy, por decisión propia, quiero decirte que te tengo presente y te aprecio de verdad.</p>
+<p>Voy a estar presente, conquistándote cada día: con detalles, con paciencia y demostrándote con hechos lo que siento.</p>
+<p class="firma">Con cariño, Hector</p>
 </div>
 </main>
-<script>
-const f=document.getElementById('f');
-[[10,0,'#ff6fa5',92],[8,22,'#ff9cc2',68],[6,0,'#ffc4da',45]].forEach(([n,off,c,l],k)=>{
-for(let i=0;i<n;i++){const p=document.createElementNS('http://www.w3.org/2000/svg','path');
-p.setAttribute('d',`M0 0C${l*.45} ${-l*.35} ${l*.3} ${-l} 0 ${-l}C${-l*.3} ${-l} ${-l*.45} ${-l*.35} 0 0`);
-p.setAttribute('fill',c);p.setAttribute('class','p');
-p.style.setProperty('--a',(i*360/n+off)+'deg');p.style.setProperty('--d',(k*.35+i*.05)+'s');f.appendChild(p)}});
-document.getElementById('b').onclick=()=>document.getElementById('m').classList.add('abierta');
-for(let i=0;i<35;i++){const s=document.createElement('i');s.className='nieve';s.style.left=Math.random()*100+'vw';s.style.animationDuration=6+Math.random()*8+'s';s.style.animationDelay=-Math.random()*10+'s';document.body.appendChild(s)}
-</script></body></html>
+<script>document.getElementById('b').onclick=()=>document.getElementById('m').classList.add('on')</script>
+</body></html>
